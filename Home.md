@@ -1,4 +1,4 @@
-# Welcome to the gargoyle(custom) wiki!
+# Welcome to the gargoyle(customed) wiki!
 This branch is fork from ericpaulbishop/gargoyle,aim to pre-setting for chinese user in China homeland.
 Due to our complex Internet,our router need addtion function to keep us away from NET risk,that's what this branch try for.
 ## Include:
